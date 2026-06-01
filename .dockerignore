@@ -1,0 +1,16 @@
+# .dockerignore
+**/.git
+**/.vs
+**/.vscode
+**/.idea
+**/.venv
+**/venv
+**/env
+**/__pycache__
+**/node_modules
+**/dist
+**/bin
+**/obj
+Data/
+**/node_modules
+*.pkl

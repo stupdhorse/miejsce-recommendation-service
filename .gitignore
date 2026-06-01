@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+*.pkl
+*.db
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
